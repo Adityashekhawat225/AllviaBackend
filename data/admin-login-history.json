@@ -1,0 +1,29 @@
+[
+  {
+    "email": "admin@adi.com",
+    "role": "super_admin",
+    "success": true,
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "id": "LOGIN-1798554678205-d1b922",
+    "createdAt": "2026-12-29T14:31:18.205Z"
+  },
+  {
+    "email": "not-a-real-admin@example.com",
+    "success": false,
+    "reason": "invalid_credentials",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.19041.7802",
+    "id": "LOGIN-1798526285209-6893c1",
+    "createdAt": "2026-12-29T06:38:05.209Z"
+  },
+  {
+    "email": "admin@adi.com",
+    "role": "super_admin",
+    "success": true,
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.151.0 Chrome/150.0.7871.250 Electron/43.8.13 Safari/537.36",
+    "id": "LOGIN-1798526116107-61e01d",
+    "createdAt": "2026-12-29T06:35:16.107Z"
+  }
+]

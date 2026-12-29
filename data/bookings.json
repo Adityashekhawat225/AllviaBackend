@@ -1,0 +1,43 @@
+[
+  {
+    "id": "MY-07687525",
+    "customerName": "Harish saini",
+    "phone": "+918619627463",
+    "service": "AC repair",
+    "area": "Current location",
+    "city": "Jaipur Municipal Corporation",
+    "serviceAddress": {
+      "line1": "Jaipur Municipal Corporation,  Sanganer Tehsil",
+      "area": "Current location",
+      "city": "Jaipur Municipal Corporation",
+      "pincode": "302020",
+      "source": "current",
+      "latitude": 26.854900750125985,
+      "longitude": 75.72334115322042,
+      "accuracy": 121
+    },
+    "scheduledAt": "2026-12-23T07:30:00.000Z",
+    "scheduledDate": "2026-12-23",
+    "timeSlot": "13:00-14:00",
+    "slotStart": "13:00",
+    "slotEnd": "14:00",
+    "amount": 0,
+    "items": [
+      {
+        "key": "ac-repair-ac-installation-ac-install-ac-install",
+        "serviceId": "ac-repair",
+        "service": "AC repair",
+        "subService": "Installation & uninstallation",
+        "childService": "AC installation",
+        "planId": "ac-install",
+        "planName": "AC installation",
+        "price": 835,
+        "duration": "150 mins",
+        "quantity": 1,
+        "amount": 0
+      }
+    ],
+    "status": "Pending",
+    "createdAt": "2026-12-23T06:34:47.526Z"
+  }
+]

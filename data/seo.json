@@ -1,0 +1,1219 @@
+{
+  "config": {
+    "websiteName": "Allvia",
+    "brandName": "Allvia",
+    "logoUrl": "",
+    "brandDescription": "At-home services for your home, beauty and everyday journeys.",
+    "socialProfiles": [],
+    "siteUrl": "http://localhost:3000",
+    "defaultTitle": "At-home services in Jaipur | Allvia",
+    "defaultDescription": "Explore appliance care, salon at home, cleaning, painting and driver services in Jaipur.",
+    "defaultOgImage": "/services/optimized/appliance-service-sheet-v2.png"
+  },
+  "categories": [
+    {
+      "id": "category-beauty-salon",
+      "name": "Beauty and personal care",
+      "slug": "beauty-salon",
+      "catalogCategory": "Beauty & salon",
+      "title": "Beauty and personal care in Jaipur | Allvia",
+      "metaDescription": "Explore beauty and personal care services in Jaipur. Compare available options, plans and transparent starting prices before you book.",
+      "h1": "Beauty and personal care in Jaipur",
+      "intro": "Browse beauty and personal care options available through Allvia. Select a service to compare its child services and plans.",
+      "published": true,
+      "indexable": true,
+      "keywords": {
+        "primary": [
+          "Beauty and personal care in Jaipur"
+        ],
+        "secondary": [
+          "Beauty and personal care services Jaipur",
+          "professional beauty and personal care Jaipur"
+        ],
+        "longTail": [
+          "book beauty and personal care at home Jaipur",
+          "best beauty and personal care service near me"
+        ],
+        "intent": [
+          "commercial",
+          "transactional",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "category-home-services",
+      "name": "Home care and maintenance",
+      "slug": "home-services",
+      "catalogCategory": "Home services",
+      "title": "Home care and maintenance in Jaipur | Allvia",
+      "metaDescription": "Explore home care and maintenance services in Jaipur. Compare available options, plans and transparent starting prices before you book.",
+      "h1": "Home care and maintenance in Jaipur",
+      "intro": "Browse home care and maintenance options available through Allvia. Select a service to compare its child services and plans.",
+      "published": true,
+      "indexable": true,
+      "keywords": {
+        "primary": [
+          "Home care and maintenance in Jaipur"
+        ],
+        "secondary": [
+          "Home care and maintenance services Jaipur",
+          "professional home care and maintenance Jaipur"
+        ],
+        "longTail": [
+          "book home care and maintenance at home Jaipur",
+          "best home care and maintenance service near me"
+        ],
+        "intent": [
+          "commercial",
+          "transactional",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "category-appliance-repair",
+      "name": "Appliance repair and maintenance",
+      "slug": "appliance-repair",
+      "catalogCategory": "Appliances",
+      "title": "Appliance repair and maintenance in Jaipur | Allvia",
+      "metaDescription": "Explore appliance repair and maintenance services in Jaipur. Compare available options, plans and transparent starting prices before you book.",
+      "h1": "Appliance repair and maintenance in Jaipur",
+      "intro": "Browse appliance repair and maintenance options available through Allvia. Select a service to compare its child services and plans.",
+      "published": true,
+      "indexable": true,
+      "keywords": {
+        "primary": [
+          "Appliance repair and maintenance in Jaipur"
+        ],
+        "secondary": [
+          "Appliance repair and maintenance services Jaipur",
+          "professional appliance repair and maintenance Jaipur"
+        ],
+        "longTail": [
+          "book appliance repair and maintenance at home Jaipur",
+          "best appliance repair and maintenance service near me"
+        ],
+        "intent": [
+          "commercial",
+          "transactional",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "category-driver-services",
+      "name": "Driver hire and travel support",
+      "slug": "driver-services",
+      "catalogCategory": "Driver services",
+      "title": "Driver hire and travel support in Jaipur | Allvia",
+      "metaDescription": "Explore driver hire and travel support services in Jaipur. Compare available options, plans and transparent starting prices before you book.",
+      "h1": "Driver hire and travel support in Jaipur",
+      "intro": "Browse driver hire and travel support options available through Allvia. Select a service to compare its child services and plans.",
+      "published": true,
+      "indexable": true,
+      "keywords": {
+        "primary": [
+          "Driver hire and travel support in Jaipur"
+        ],
+        "secondary": [
+          "Driver hire and travel support services Jaipur",
+          "professional driver hire and travel support Jaipur"
+        ],
+        "longTail": [
+          "book driver hire and travel support at home Jaipur",
+          "best driver hire and travel support service near me"
+        ],
+        "intent": [
+          "commercial",
+          "transactional",
+          "near-me"
+        ]
+      }
+    }
+  ],
+  "cities": [
+    {
+      "id": "city-jaipur",
+      "countrySlug": "india",
+      "countryName": "India",
+      "stateSlug": "rajasthan",
+      "stateName": "Rajasthan",
+      "citySlug": "jaipur",
+      "cityName": "Jaipur",
+      "title": "At-home services in Jaipur | Allvia",
+      "metaDescription": "Find appliance repair, salon at home, cleaning, painting and driver services in Jaipur with clear plans and booking support.",
+      "h1": "At-home services in Jaipur",
+      "intro": "Explore home, beauty and everyday travel services for Jaipur. Choose a service, review its plan details and confirm your request with your name and phone number.",
+      "published": true,
+      "indexable": true
+    }
+  ],
+  "localities": [
+    {
+      "id": "locality-jaipur-mansarovar",
+      "citySlug": "jaipur",
+      "slug": "mansarovar",
+      "name": "Mansarovar",
+      "title": "At-home services in Mansarovar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Mansarovar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Mansarovar, Jaipur",
+      "intro": "This Mansarovar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302020"
+      ],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "India Post lists Mansarovar, Jaipur as PIN 302020. Business coverage is not locality-mapped in the database yet."
+    },
+    {
+      "id": "locality-jaipur-vaishali-nagar",
+      "citySlug": "jaipur",
+      "slug": "vaishali-nagar",
+      "name": "Vaishali Nagar",
+      "title": "At-home services in Vaishali Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vaishali Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Vaishali Nagar, Jaipur",
+      "intro": "This Vaishali Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302021"
+      ],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "India Post lists Vaishali Nagar, Jaipur as PIN 302021. Business coverage is not locality-mapped in the database yet."
+    },
+    {
+      "id": "locality-jaipur-malviya-nagar",
+      "citySlug": "jaipur",
+      "slug": "malviya-nagar",
+      "name": "Malviya Nagar",
+      "title": "At-home services in Malviya Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Malviya Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Malviya Nagar, Jaipur",
+      "intro": "This Malviya Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302017"
+      ],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63",
+        "https://www.indiapost.gov.in/post-office-details?pincode=302017"
+      ],
+      "verificationNote": "India Post lists Malviya Nagar, Jaipur as PIN 302017. Business coverage is not locality-mapped in the database yet."
+    },
+    {
+      "id": "locality-jaipur-jagatpura",
+      "citySlug": "jaipur",
+      "slug": "jagatpura",
+      "name": "Jagatpura",
+      "title": "At-home services in Jagatpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jagatpura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Jagatpura, Jaipur",
+      "intro": "This Jagatpura service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302017",
+        "302025"
+      ],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "conflicting",
+      "postalSources": [
+        "https://www.indiapost.gov.in/post-office-details?pincode=302017",
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "India Post current post-office details show Jagatpura S.O as 302017, while the consolidated Post Offices PDF lists Jagatpura as 302025. Resolve this postal conflict before activation."
+    },
+    {
+      "id": "locality-jaipur-raja-park",
+      "citySlug": "jaipur",
+      "slug": "raja-park",
+      "name": "Raja Park",
+      "title": "At-home services in Raja Park, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Raja Park, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Raja Park, Jaipur",
+      "intro": "This Raja Park service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-c-scheme",
+      "citySlug": "jaipur",
+      "slug": "c-scheme",
+      "name": "C-Scheme",
+      "title": "At-home services in C-Scheme, Jaipur | Allvia",
+      "metaDescription": "Explore service options for C-Scheme, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in C-Scheme, Jaipur",
+      "intro": "This C-Scheme service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-tonk-road",
+      "citySlug": "jaipur",
+      "slug": "tonk-road",
+      "name": "Tonk Road",
+      "title": "At-home services in Tonk Road, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Tonk Road, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Tonk Road, Jaipur",
+      "intro": "This Tonk Road service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-pratap-nagar",
+      "citySlug": "jaipur",
+      "slug": "pratap-nagar",
+      "name": "Pratap Nagar",
+      "title": "At-home services in Pratap Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Pratap Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Pratap Nagar, Jaipur",
+      "intro": "This Pratap Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-sanganer",
+      "citySlug": "jaipur",
+      "slug": "sanganer",
+      "name": "Sanganer",
+      "title": "At-home services in Sanganer, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sanganer, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Sanganer, Jaipur",
+      "intro": "This Sanganer service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-jhotwara",
+      "citySlug": "jaipur",
+      "slug": "jhotwara",
+      "name": "Jhotwara",
+      "title": "At-home services in Jhotwara, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jhotwara, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Jhotwara, Jaipur",
+      "intro": "This Jhotwara service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-sodala",
+      "citySlug": "jaipur",
+      "slug": "sodala",
+      "name": "Sodala",
+      "title": "At-home services in Sodala, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sodala, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Sodala, Jaipur",
+      "intro": "This Sodala service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-shyam-nagar",
+      "citySlug": "jaipur",
+      "slug": "shyam-nagar",
+      "name": "Shyam Nagar",
+      "title": "At-home services in Shyam Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Shyam Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Shyam Nagar, Jaipur",
+      "intro": "This Shyam Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-nirman-nagar",
+      "citySlug": "jaipur",
+      "slug": "nirman-nagar",
+      "name": "Nirman Nagar",
+      "title": "At-home services in Nirman Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Nirman Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Nirman Nagar, Jaipur",
+      "intro": "This Nirman Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-durgapura",
+      "citySlug": "jaipur",
+      "slug": "durgapura",
+      "name": "Durgapura",
+      "title": "At-home services in Durgapura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Durgapura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Durgapura, Jaipur",
+      "intro": "This Durgapura service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-gopalpura",
+      "citySlug": "jaipur",
+      "slug": "gopalpura",
+      "name": "Gopalpura",
+      "title": "At-home services in Gopalpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Gopalpura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Gopalpura, Jaipur",
+      "intro": "This Gopalpura service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-vidhyadhar-nagar",
+      "citySlug": "jaipur",
+      "slug": "vidhyadhar-nagar",
+      "name": "Vidhyadhar Nagar",
+      "title": "At-home services in Vidhyadhar Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vidhyadhar Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Vidhyadhar Nagar, Jaipur",
+      "intro": "This Vidhyadhar Nagar service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-civil-lines",
+      "citySlug": "jaipur",
+      "slug": "civil-lines",
+      "name": "Civil Lines",
+      "title": "At-home services in Civil Lines, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Civil Lines, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Civil Lines, Jaipur",
+      "intro": "This Civil Lines service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-ajmer-road",
+      "citySlug": "jaipur",
+      "slug": "ajmer-road",
+      "name": "Ajmer Road",
+      "title": "At-home services in Ajmer Road, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Ajmer Road, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Ajmer Road, Jaipur",
+      "intro": "This Ajmer Road service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-sitapura",
+      "citySlug": "jaipur",
+      "slug": "sitapura",
+      "name": "Sitapura",
+      "title": "At-home services in Sitapura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sitapura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Sitapura, Jaipur",
+      "intro": "This Sitapura service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    },
+    {
+      "id": "locality-jaipur-vaishali-nagar-extension",
+      "citySlug": "jaipur",
+      "slug": "vaishali-nagar-extension",
+      "name": "Vaishali Nagar Extension",
+      "title": "At-home services in Vaishali Nagar Extension, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vaishali Nagar Extension, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "h1": "At-home services in Vaishali Nagar Extension, Jaipur",
+      "intro": "This Vaishali Nagar Extension service-area page is ready for verified local coverage, service links and booking information.",
+      "coverageStatus": "pending",
+      "published": false,
+      "indexable": false,
+      "nearbyLocalities": [],
+      "pincodes": [],
+      "availableServiceIds": [],
+      "postalVerificationStatus": "unverified",
+      "postalSources": [],
+      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+    }
+  ],
+  "services": [
+    {
+      "id": "service-womens-salon",
+      "serviceId": "womens-salon",
+      "slug": "womens-salon",
+      "title": "Women's salon in Jaipur | Allvia",
+      "metaDescription": "Book women's salon in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Women's salon in Jaipur",
+      "intro": "Compare women's salon options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Women's salon?",
+          "answer": "Salon-quality beauty and grooming at your doorstep. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Women's salon shown?",
+          "answer": "Plans start from Rs 249. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Women's salon available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "women's salon at home Jaipur",
+          "beauty parlour at home Jaipur"
+        ],
+        "secondary": [
+          "women's salon home service Jaipur",
+          "women's haircut at home Jaipur",
+          "facial at home Jaipur",
+          "women's salon Mansarovar",
+          "women's salon Vaishali Nagar"
+        ],
+        "longTail": [
+          "book women's salon at home in Jaipur",
+          "women's salon near me Jaipur",
+          "women's salon in Malviya Nagar",
+          "women's salon in Jagatpura",
+          "महिलाओं का सैलून घर पर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-mens-salon",
+      "serviceId": "mens-salon",
+      "slug": "mens-salon",
+      "title": "Men's salon in Jaipur | Allvia",
+      "metaDescription": "Book men's salon in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Men's salon in Jaipur",
+      "intro": "Compare men's salon options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Men's salon?",
+          "answer": "Sharp grooming and relaxing care at home. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Men's salon shown?",
+          "answer": "Plans start from Rs 349. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Men's salon available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "men's salon at home Jaipur",
+          "men's grooming at home Jaipur"
+        ],
+        "secondary": [
+          "men's haircut at home Jaipur",
+          "beard trimming at home Jaipur",
+          "men's massage at home Jaipur",
+          "men's salon Mansarovar",
+          "men's salon Vaishali Nagar"
+        ],
+        "longTail": [
+          "book men's salon at home in Jaipur",
+          "men's salon near me Jaipur",
+          "men's salon in Malviya Nagar",
+          "men's salon in Jagatpura",
+          "पुरुषों का सैलून घर पर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-home-cleaning",
+      "serviceId": "home-cleaning",
+      "slug": "home-cleaning",
+      "title": "Home cleaning in Jaipur | Allvia",
+      "metaDescription": "Book home cleaning in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Home cleaning in Jaipur",
+      "intro": "Compare home cleaning options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Home cleaning?",
+          "answer": "A cleaner, lighter home with trained professionals. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Home cleaning shown?",
+          "answer": "Plans start from Rs 399. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Home cleaning available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "home cleaning services Jaipur",
+          "house cleaning service Jaipur"
+        ],
+        "secondary": [
+          "deep home cleaning Jaipur",
+          "bathroom cleaning service Jaipur",
+          "kitchen cleaning service Jaipur",
+          "home cleaning Mansarovar",
+          "home cleaning Vaishali Nagar"
+        ],
+        "longTail": [
+          "book home cleaning in Jaipur",
+          "home cleaning near me Jaipur",
+          "deep cleaning service in Malviya Nagar",
+          "house cleaning in Jagatpura",
+          "घर की सफाई सेवा जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-ac-repair",
+      "serviceId": "ac-repair",
+      "slug": "ac-repair",
+      "title": "AC repair in Jaipur | Allvia",
+      "metaDescription": "Book ac repair in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "AC repair in Jaipur",
+      "intro": "Compare ac repair options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under AC repair?",
+          "answer": "Service, repair and installation for split and window ACs. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for AC repair shown?",
+          "answer": "Plans start from Rs 315. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is AC repair available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "AC repair in Jaipur",
+          "AC service in Jaipur"
+        ],
+        "secondary": [
+          "AC technician Jaipur",
+          "split AC repair Jaipur",
+          "window AC repair Jaipur",
+          "AC repair Mansarovar",
+          "AC service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book AC repair at home in Jaipur",
+          "AC repair near me Jaipur",
+          "AC repair in Malviya Nagar",
+          "AC technician in Jagatpura",
+          "एसी रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-refrigerator",
+      "serviceId": "refrigerator",
+      "slug": "refrigerator",
+      "title": "Refrigerator in Jaipur | Allvia",
+      "metaDescription": "Book refrigerator in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Refrigerator in Jaipur",
+      "intro": "Compare refrigerator options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Refrigerator?",
+          "answer": "Cooling, repair and installation support. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Refrigerator shown?",
+          "answer": "Plans start from Rs 199. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Refrigerator available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "refrigerator repair in Jaipur",
+          "fridge repair service Jaipur"
+        ],
+        "secondary": [
+          "refrigerator service Jaipur",
+          "fridge technician Jaipur",
+          "refrigerator not cooling repair Jaipur",
+          "refrigerator repair Mansarovar",
+          "fridge service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book refrigerator repair at home Jaipur",
+          "refrigerator repair near me Jaipur",
+          "fridge repair in Malviya Nagar",
+          "refrigerator technician in Jagatpura",
+          "फ्रिज रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-microwave",
+      "serviceId": "microwave",
+      "slug": "microwave",
+      "title": "Microwave in Jaipur | Allvia",
+      "metaDescription": "Book microwave in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Microwave in Jaipur",
+      "intro": "Compare microwave options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Microwave?",
+          "answer": "Microwave check-up, service and repair. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Microwave shown?",
+          "answer": "Plans start from Rs 199. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Microwave available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "microwave oven repair Jaipur",
+          "microwave service Jaipur"
+        ],
+        "secondary": [
+          "microwave technician Jaipur",
+          "microwave not heating repair Jaipur",
+          "convection microwave repair Jaipur",
+          "microwave repair Mansarovar",
+          "microwave service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book microwave repair at home Jaipur",
+          "microwave repair near me Jaipur",
+          "microwave service in Malviya Nagar",
+          "microwave technician in Jagatpura",
+          "माइक्रोवेव रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-washing-machine",
+      "serviceId": "washing-machine",
+      "slug": "washing-machine",
+      "title": "Washing machine in Jaipur | Allvia",
+      "metaDescription": "Book washing machine in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Washing machine in Jaipur",
+      "intro": "Compare washing machine options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Washing machine?",
+          "answer": "Repair, check-up, service and installation for top-load and front-load machines. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Washing machine shown?",
+          "answer": "Plans start from Rs 199. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Washing machine available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "washing machine repair in Jaipur",
+          "washing machine service Jaipur"
+        ],
+        "secondary": [
+          "washing machine technician Jaipur",
+          "front load washing machine repair Jaipur",
+          "top load washing machine service Jaipur",
+          "washing machine repair Mansarovar",
+          "washing machine service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book washing machine repair at home Jaipur",
+          "washing machine repair near me Jaipur",
+          "washing machine service in Malviya Nagar",
+          "washing machine technician in Jagatpura",
+          "वॉशिंग मशीन रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-geyser",
+      "serviceId": "geyser",
+      "slug": "geyser",
+      "title": "Geyser in Jaipur | Allvia",
+      "metaDescription": "Book geyser in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Geyser in Jaipur",
+      "intro": "Compare geyser options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Geyser?",
+          "answer": "Geyser servicing, repair and installation. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Geyser shown?",
+          "answer": "Plans start from Rs 199. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Geyser available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "geyser repair in Jaipur",
+          "geyser service Jaipur"
+        ],
+        "secondary": [
+          "water heater repair Jaipur",
+          "geyser installation Jaipur",
+          "geyser not heating repair Jaipur",
+          "geyser repair Mansarovar",
+          "geyser service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book geyser repair at home Jaipur",
+          "geyser repair near me Jaipur",
+          "geyser service in Malviya Nagar",
+          "geyser technician in Jagatpura",
+          "गीजर रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-water-purifier",
+      "serviceId": "water-purifier",
+      "slug": "water-purifier",
+      "title": "Water purifier in Jaipur | Allvia",
+      "metaDescription": "Book water purifier in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Water purifier in Jaipur",
+      "intro": "Compare water purifier options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Water purifier?",
+          "answer": "RO service, filter replacement and installation. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Water purifier shown?",
+          "answer": "Plans start from Rs 199. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Water purifier available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "RO service in Jaipur",
+          "water purifier repair Jaipur"
+        ],
+        "secondary": [
+          "RO technician Jaipur",
+          "RO filter replacement Jaipur",
+          "water purifier installation Jaipur",
+          "RO service Mansarovar",
+          "water purifier service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book RO service at home Jaipur",
+          "water purifier repair near me Jaipur",
+          "RO service in Malviya Nagar",
+          "water purifier technician in Jagatpura",
+          "आरओ सर्विस जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-kitchen-chimney",
+      "serviceId": "kitchen-chimney",
+      "slug": "kitchen-chimney",
+      "title": "Kitchen chimney in Jaipur | Allvia",
+      "metaDescription": "Book kitchen chimney in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Kitchen chimney in Jaipur",
+      "intro": "Compare kitchen chimney options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Kitchen chimney?",
+          "answer": "Deep cleaning, repair and installation for kitchen chimneys. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Kitchen chimney shown?",
+          "answer": "Plans start from Rs 249. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Kitchen chimney available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "kitchen chimney repair Jaipur",
+          "chimney service Jaipur"
+        ],
+        "secondary": [
+          "kitchen chimney cleaning Jaipur",
+          "chimney installation Jaipur",
+          "chimney technician Jaipur",
+          "chimney repair Mansarovar",
+          "chimney service Vaishali Nagar"
+        ],
+        "longTail": [
+          "book kitchen chimney service Jaipur",
+          "kitchen chimney repair near me Jaipur",
+          "chimney deep cleaning in Malviya Nagar",
+          "chimney technician in Jagatpura",
+          "किचन चिमनी रिपेयर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-painting-waterproofing",
+      "serviceId": "painting-waterproofing",
+      "slug": "painting-waterproofing",
+      "title": "Painting & waterproofing in Jaipur | Allvia",
+      "metaDescription": "Book painting & waterproofing in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Painting & waterproofing in Jaipur",
+      "intro": "Compare painting & waterproofing options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Painting & waterproofing?",
+          "answer": "Fresh walls and reliable waterproofing by trained professionals. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Painting & waterproofing shown?",
+          "answer": "Plans start from Rs 699. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Painting & waterproofing available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "painting services Jaipur",
+          "waterproofing services Jaipur"
+        ],
+        "secondary": [
+          "house painting service Jaipur",
+          "interior painting Jaipur",
+          "terrace waterproofing Jaipur",
+          "painting service Mansarovar",
+          "waterproofing Vaishali Nagar"
+        ],
+        "longTail": [
+          "book home painting service Jaipur",
+          "waterproofing service near me Jaipur",
+          "wall dampness treatment in Malviya Nagar",
+          "house painting in Jagatpura",
+          "पेंटिंग सर्विस जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-hire-driver",
+      "serviceId": "hire-driver",
+      "slug": "hire-driver",
+      "title": "Hire a driver in Jaipur | Allvia",
+      "metaDescription": "Book hire a driver in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Hire a driver in Jaipur",
+      "intro": "Compare hire a driver options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Hire a driver?",
+          "answer": "Verified professional drivers for your own car, cab or daily routine. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Hire a driver shown?",
+          "answer": "Plans start from Rs 499. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Hire a driver available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "hire a driver in Jaipur",
+          "driver hire Jaipur"
+        ],
+        "secondary": [
+          "personal car driver Jaipur",
+          "professional driver Jaipur",
+          "hourly driver hire Jaipur",
+          "driver hire Mansarovar",
+          "driver hire Vaishali Nagar"
+        ],
+        "longTail": [
+          "book a driver for my car in Jaipur",
+          "driver hire near me Jaipur",
+          "full day driver in Malviya Nagar",
+          "chauffeur service in Jagatpura",
+          "ड्राइवर किराये पर जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    },
+    {
+      "id": "service-car-pooling",
+      "serviceId": "car-pooling",
+      "slug": "car-pooling",
+      "title": "Car pooling in Jaipur | Allvia",
+      "metaDescription": "Book car pooling in Jaipur with clear service options, child services and plans shown before confirmation.",
+      "h1": "Car pooling in Jaipur",
+      "intro": "Compare car pooling options, review plan inclusions and send a booking request after selecting your area.",
+      "published": true,
+      "indexable": true,
+      "faqs": [
+        {
+          "question": "What can I book under Car pooling?",
+          "answer": "Verified shared rides for city commutes and intercity journeys across Jaipur. Choose a sub-service and child service to see the currently active plans and inclusions."
+        },
+        {
+          "question": "How is the price for Car pooling shown?",
+          "answer": "Plans start from Rs 99. Parts or materials, if required, are quoted separately after inspection."
+        },
+        {
+          "question": "Is Car pooling available in my area?",
+          "answer": "Select your city and locality first. The operations team controls which localities are published, so unavailable or unverified areas are not presented as confirmed coverage."
+        }
+      ],
+      "keywords": {
+        "primary": [
+          "car pooling Jaipur",
+          "shared ride Jaipur"
+        ],
+        "secondary": [
+          "carpool service Jaipur",
+          "shared cab Jaipur",
+          "daily shared commute Jaipur",
+          "car pooling Mansarovar",
+          "car pooling Vaishali Nagar"
+        ],
+        "longTail": [
+          "book a shared ride in Jaipur",
+          "car pooling near me Jaipur",
+          "shared ride from Malviya Nagar",
+          "car pool from Jagatpura",
+          "कार पूलिंग जयपुर"
+        ],
+        "intent": [
+          "transactional",
+          "commercial",
+          "local",
+          "near-me"
+        ]
+      }
+    }
+  ],
+  "serviceLocalities": []
+}

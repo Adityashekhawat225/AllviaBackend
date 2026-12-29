@@ -1,0 +1,8 @@
+[
+  {"category":"Appliances","service":"Washing machine","types":["Repair","Service","Check-up"],"plans":"04 plans","bookings":"0","price":"From Rs 249","status":"Active"},
+  {"category":"Appliances","service":"AC repair","types":["Repair","Installation","AMC"],"plans":"05 plans","bookings":"0","price":"From Rs 249","status":"Active"},
+  {"category":"Appliances","service":"Refrigerator","types":["Repair","Service","Check-up"],"plans":"03 plans","bookings":"0","price":"From Rs 299","status":"Active"},
+  {"category":"Home services","service":"Home cleaning","types":["1 BHK","2 BHK","Full home"],"plans":"06 plans","bookings":"0","price":"From Rs 399","status":"Active"},
+  {"category":"Beauty & salon","service":"Women's salon","types":["Hair","Make-up","Spa"],"plans":"08 plans","bookings":"0","price":"From Rs 499","status":"Active"},
+  {"category":"Driver services","service":"Personal driver","types":["Hourly","Full day","Outstation"],"plans":"04 plans","bookings":"0","price":"From Rs 699","status":"Inactive"}
+]

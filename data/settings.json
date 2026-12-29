@@ -1,0 +1,22 @@
+{
+  "id": "general",
+  "brandName": "Allvia",
+  "tagline": "Thoughtful services for real life.",
+  "supportEmail": "careallvia@gmail.com",
+  "supportPhone": "+91 90000 00000",
+  "websiteUrl": "http://localhost:3000",
+  "defaultState": "Rajasthan",
+  "defaultCity": "Jaipur",
+  "currency": "INR",
+  "timezone": "Asia/Kolkata",
+  "bookingStartHour": 7,
+  "bookingEndHour": 21,
+  "bookingNotice": "Our team will call to confirm the professional and final scope before work begins.",
+  "notifications": {
+    "newBooking": true,
+    "bookingStatus": true,
+    "lowCoverage": true,
+    "weeklyDigest": false
+  },
+  "updatedAt": "2026-12-24T05:27:33.292Z"
+}

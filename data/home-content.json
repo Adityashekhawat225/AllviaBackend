@@ -1,0 +1,157 @@
+{
+  "brand": "Allvia",
+  "hero": {
+    "kicker": "MOSTLY BOOKED NEAR YOU",
+    "title": "Popular services,",
+    "emphasis": "on repeat.",
+    "subtitle": "Premium care for your home, beauty and everyday journeys."
+  },
+  "featured": [
+    {
+      "id": "salon-at-home",
+      "eyebrow": "SALON AT HOME",
+      "title": "Get additional 25% off on your first booking",
+      "description": "Salon-quality beauty and grooming at your doorstep",
+      "cta": "Book now",
+      "image": "/services/optimized/salon-at-home.jpg",
+      "active": true
+    },
+    {
+      "id": "home-cleaning",
+      "eyebrow": "HOME CLEANING",
+      "title": "A cleaner home, a lighter day",
+      "description": "Deep cleaning by verified professionals",
+      "cta": "Book now",
+      "image": "/services/optimized/home-cleaning.jpg",
+      "active": true
+    },
+    {
+      "id": "driver-hire",
+      "eyebrow": "DRIVER HIRE",
+      "title": "Your day, in good hands",
+      "description": "A verified driver by the hour, day or trip",
+      "cta": "Book now",
+      "image": "/services/optimized/driver-hire-rajasthani.jpg",
+      "active": true
+    },
+    {
+      "id": "painting",
+      "eyebrow": "PAINTING & WATERPROOFING",
+      "title": "Fresh walls. Lasting finish.",
+      "description": "Reliable painting and waterproofing experts",
+      "cta": "Book now",
+      "image": "/services/optimized/painting.jpg",
+      "active": true
+    }
+  ],
+  "services": [
+    {
+      "id": "womens-salon",
+      "category": "Beauty & salon",
+      "name": "Women's salon",
+      "description": "Beauty at home",
+      "image": "/services/optimized/womens-salon-premium.png",
+      "price": "From Rs 499",
+      "active": true
+    },
+    {
+      "id": "mens-salon",
+      "category": "Beauty & salon",
+      "name": "Men's salon",
+      "description": "Grooming at home",
+      "image": "/services/optimized/mens-salon-premium.png",
+      "price": "From Rs 299",
+      "active": true
+    },
+    {
+      "id": "home-cleaning",
+      "category": "Home services",
+      "name": "Home cleaning",
+      "description": "Deep clean & tidy",
+      "image": "/services/optimized/home-cleaning.jpg",
+      "price": "From Rs 399",
+      "active": true
+    },
+    {
+      "id": "ac-repair",
+      "category": "Appliances",
+      "name": "AC repair",
+      "description": "Service & installation",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 249",
+      "active": true
+    },
+    {
+      "id": "refrigerator",
+      "category": "Appliances",
+      "name": "Refrigerator",
+      "description": "Cooling & repair",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 299",
+      "active": true
+    },
+    {
+      "id": "microwave",
+      "category": "Appliances",
+      "name": "Microwave",
+      "description": "Kitchen appliance care",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 199",
+      "active": true
+    },
+    {
+      "id": "washing-machine",
+      "category": "Appliances",
+      "name": "Washing machine",
+      "description": "Repair & maintenance",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 249",
+      "active": true
+    },
+    {
+      "id": "geyser",
+      "category": "Appliances",
+      "name": "Geyser",
+      "description": "Heating & installation",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 299",
+      "active": true
+    },
+    {
+      "id": "water-purifier",
+      "category": "Appliances",
+      "name": "Water purifier",
+      "description": "RO service & filters",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 199",
+      "active": true
+    },
+    {
+      "id": "kitchen-chimney",
+      "category": "Appliances",
+      "name": "Kitchen chimney",
+      "description": "Clean & repair",
+      "image": "/services/optimized/appliance-care.jpg",
+      "price": "From Rs 349",
+      "active": true
+    },
+    {
+      "id": "painting",
+      "category": "Home services",
+      "name": "Painting & waterproofing",
+      "description": "Fresh walls, lasting finish",
+      "image": "/services/optimized/painting.jpg",
+      "price": "From Rs 699",
+      "active": true
+    },
+    {
+      "id": "hire-driver",
+      "category": "Driver services",
+      "name": "Hire a driver",
+      "description": "Hourly or full day",
+      "image": "/services/optimized/driver-hire-rajasthani.jpg",
+      "price": "From Rs 699",
+      "active": true
+    }
+  ]
+}
