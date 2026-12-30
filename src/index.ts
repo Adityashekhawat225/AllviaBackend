@@ -158,12 +158,12 @@ function normalizeOrderItems(value:unknown):SafeOrderItem[]|null{
   for(const raw of value){
     if(!isPlainRecord(raw))return null;
     const quantity=Number(raw.quantity??1);
-    const amount=Number(raw.amount);
+    const amount=Number(raw.amount??raw.price);
     const item={
       serviceId:cleanText(raw.serviceId,120),
       service:cleanText(raw.service,160),
-      subService:cleanText(raw.subService,160),
-      childService:cleanText(raw.childService,160),
+      subService:cleanText(raw.subServiceId??raw.subService,160),
+      childService:cleanText(raw.childServiceId??raw.childService,160),
       planId:cleanText(raw.planId,120),
       planName:cleanText(raw.planName,160),
       duration:cleanText(raw.duration,80)||undefined,

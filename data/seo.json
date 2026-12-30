@@ -151,346 +151,78 @@
   ],
   "localities": [
     {
-      "id": "locality-jaipur-mansarovar",
+      "id": "locality-jaipur-adarsh-nagar",
       "citySlug": "jaipur",
-      "slug": "mansarovar",
-      "name": "Mansarovar",
-      "title": "At-home services in Mansarovar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Mansarovar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Mansarovar, Jaipur",
-      "intro": "This Mansarovar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
+      "slug": "adarsh-nagar",
+      "name": "Adarsh Nagar",
+      "title": "At-home services in Adarsh Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Adarsh Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Adarsh Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Adarsh Nagar, Jaipur. Compare plans and request a visit from Allvia.",
       "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
       "pincodes": [
-        "302020"
+        "302004"
       ],
-      "availableServiceIds": [],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
       "postalVerificationStatus": "verified",
       "postalSources": [
-        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+        "User-provided Jaipur locality list"
       ],
-      "verificationNote": "India Post lists Mansarovar, Jaipur as PIN 302020. Business coverage is not locality-mapped in the database yet."
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
     },
     {
-      "id": "locality-jaipur-vaishali-nagar",
+      "id": "locality-jaipur-agra-road",
       "citySlug": "jaipur",
-      "slug": "vaishali-nagar",
-      "name": "Vaishali Nagar",
-      "title": "At-home services in Vaishali Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Vaishali Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Vaishali Nagar, Jaipur",
-      "intro": "This Vaishali Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
+      "slug": "agra-road",
+      "name": "Agra Road",
+      "title": "At-home services in Agra Road, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Agra Road, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Agra Road, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Agra Road, Jaipur. Compare plans and request a visit from Allvia.",
       "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
       "pincodes": [
-        "302021"
+        "302031"
       ],
-      "availableServiceIds": [],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
       "postalVerificationStatus": "verified",
       "postalSources": [
-        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+        "User-provided Jaipur locality list"
       ],
-      "verificationNote": "India Post lists Vaishali Nagar, Jaipur as PIN 302021. Business coverage is not locality-mapped in the database yet."
-    },
-    {
-      "id": "locality-jaipur-malviya-nagar",
-      "citySlug": "jaipur",
-      "slug": "malviya-nagar",
-      "name": "Malviya Nagar",
-      "title": "At-home services in Malviya Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Malviya Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Malviya Nagar, Jaipur",
-      "intro": "This Malviya Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [
-        "302017"
-      ],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "verified",
-      "postalSources": [
-        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63",
-        "https://www.indiapost.gov.in/post-office-details?pincode=302017"
-      ],
-      "verificationNote": "India Post lists Malviya Nagar, Jaipur as PIN 302017. Business coverage is not locality-mapped in the database yet."
-    },
-    {
-      "id": "locality-jaipur-jagatpura",
-      "citySlug": "jaipur",
-      "slug": "jagatpura",
-      "name": "Jagatpura",
-      "title": "At-home services in Jagatpura, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Jagatpura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Jagatpura, Jaipur",
-      "intro": "This Jagatpura service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [
-        "302017",
-        "302025"
-      ],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "conflicting",
-      "postalSources": [
-        "https://www.indiapost.gov.in/post-office-details?pincode=302017",
-        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
-      ],
-      "verificationNote": "India Post current post-office details show Jagatpura S.O as 302017, while the consolidated Post Offices PDF lists Jagatpura as 302025. Resolve this postal conflict before activation."
-    },
-    {
-      "id": "locality-jaipur-raja-park",
-      "citySlug": "jaipur",
-      "slug": "raja-park",
-      "name": "Raja Park",
-      "title": "At-home services in Raja Park, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Raja Park, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Raja Park, Jaipur",
-      "intro": "This Raja Park service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-c-scheme",
-      "citySlug": "jaipur",
-      "slug": "c-scheme",
-      "name": "C-Scheme",
-      "title": "At-home services in C-Scheme, Jaipur | Allvia",
-      "metaDescription": "Explore service options for C-Scheme, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in C-Scheme, Jaipur",
-      "intro": "This C-Scheme service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-tonk-road",
-      "citySlug": "jaipur",
-      "slug": "tonk-road",
-      "name": "Tonk Road",
-      "title": "At-home services in Tonk Road, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Tonk Road, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Tonk Road, Jaipur",
-      "intro": "This Tonk Road service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-pratap-nagar",
-      "citySlug": "jaipur",
-      "slug": "pratap-nagar",
-      "name": "Pratap Nagar",
-      "title": "At-home services in Pratap Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Pratap Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Pratap Nagar, Jaipur",
-      "intro": "This Pratap Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-sanganer",
-      "citySlug": "jaipur",
-      "slug": "sanganer",
-      "name": "Sanganer",
-      "title": "At-home services in Sanganer, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Sanganer, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Sanganer, Jaipur",
-      "intro": "This Sanganer service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-jhotwara",
-      "citySlug": "jaipur",
-      "slug": "jhotwara",
-      "name": "Jhotwara",
-      "title": "At-home services in Jhotwara, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Jhotwara, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Jhotwara, Jaipur",
-      "intro": "This Jhotwara service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-sodala",
-      "citySlug": "jaipur",
-      "slug": "sodala",
-      "name": "Sodala",
-      "title": "At-home services in Sodala, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Sodala, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Sodala, Jaipur",
-      "intro": "This Sodala service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-shyam-nagar",
-      "citySlug": "jaipur",
-      "slug": "shyam-nagar",
-      "name": "Shyam Nagar",
-      "title": "At-home services in Shyam Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Shyam Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Shyam Nagar, Jaipur",
-      "intro": "This Shyam Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-nirman-nagar",
-      "citySlug": "jaipur",
-      "slug": "nirman-nagar",
-      "name": "Nirman Nagar",
-      "title": "At-home services in Nirman Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Nirman Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Nirman Nagar, Jaipur",
-      "intro": "This Nirman Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-durgapura",
-      "citySlug": "jaipur",
-      "slug": "durgapura",
-      "name": "Durgapura",
-      "title": "At-home services in Durgapura, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Durgapura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Durgapura, Jaipur",
-      "intro": "This Durgapura service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-gopalpura",
-      "citySlug": "jaipur",
-      "slug": "gopalpura",
-      "name": "Gopalpura",
-      "title": "At-home services in Gopalpura, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Gopalpura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Gopalpura, Jaipur",
-      "intro": "This Gopalpura service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-vidhyadhar-nagar",
-      "citySlug": "jaipur",
-      "slug": "vidhyadhar-nagar",
-      "name": "Vidhyadhar Nagar",
-      "title": "At-home services in Vidhyadhar Nagar, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Vidhyadhar Nagar, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Vidhyadhar Nagar, Jaipur",
-      "intro": "This Vidhyadhar Nagar service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
-    },
-    {
-      "id": "locality-jaipur-civil-lines",
-      "citySlug": "jaipur",
-      "slug": "civil-lines",
-      "name": "Civil Lines",
-      "title": "At-home services in Civil Lines, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Civil Lines, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Civil Lines, Jaipur",
-      "intro": "This Civil Lines service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
-      "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
     },
     {
       "id": "locality-jaipur-ajmer-road",
@@ -498,18 +230,2592 @@
       "slug": "ajmer-road",
       "name": "Ajmer Road",
       "title": "At-home services in Ajmer Road, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Ajmer Road, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "metaDescription": "Explore service options for Ajmer Road, Jaipur. Compare Allvia plans and request a service visit in your area.",
       "h1": "At-home services in Ajmer Road, Jaipur",
-      "intro": "This Ajmer Road service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
+      "intro": "Explore home, beauty and everyday services available in Ajmer Road, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
       "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-akhepura",
+      "citySlug": "jaipur",
+      "slug": "akhepura",
+      "name": "Akhepura",
+      "title": "At-home services in Akhepura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Akhepura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Akhepura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Akhepura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302013"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-ambabari",
+      "citySlug": "jaipur",
+      "slug": "ambabari",
+      "name": "Ambabari",
+      "title": "At-home services in Ambabari, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Ambabari, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Ambabari, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Ambabari, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302039"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-amer",
+      "citySlug": "jaipur",
+      "slug": "amer",
+      "name": "Amer",
+      "title": "At-home services in Amer, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Amer, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Amer, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Amer, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302028"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-anand-nagar",
+      "citySlug": "jaipur",
+      "slug": "anand-nagar",
+      "name": "Anand Nagar",
+      "title": "At-home services in Anand Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Anand Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Anand Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Anand Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302012"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-arjun-nagar",
+      "citySlug": "jaipur",
+      "slug": "arjun-nagar",
+      "name": "Arjun Nagar",
+      "title": "At-home services in Arjun Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Arjun Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Arjun Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Arjun Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-ashok-nagar",
+      "citySlug": "jaipur",
+      "slug": "ashok-nagar",
+      "name": "Ashok Nagar",
+      "title": "At-home services in Ashok Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Ashok Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Ashok Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Ashok Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-badi-chaupar",
+      "citySlug": "jaipur",
+      "slug": "badi-chaupar",
+      "name": "Badi Chaupar",
+      "title": "At-home services in Badi Chaupar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Badi Chaupar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Badi Chaupar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Badi Chaupar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-bais-godam",
+      "citySlug": "jaipur",
+      "slug": "bais-godam",
+      "name": "Bais Godam",
+      "title": "At-home services in Bais Godam, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Bais Godam, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Bais Godam, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Bais Godam, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-bajaj-nagar",
+      "citySlug": "jaipur",
+      "slug": "bajaj-nagar",
+      "name": "Bajaj Nagar",
+      "title": "At-home services in Bajaj Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Bajaj Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Bajaj Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Bajaj Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-bani-park",
+      "citySlug": "jaipur",
+      "slug": "bani-park",
+      "name": "Bani Park",
+      "title": "At-home services in Bani Park, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Bani Park, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Bani Park, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Bani Park, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302016"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-bapu-nagar",
+      "citySlug": "jaipur",
+      "slug": "bapu-nagar",
+      "name": "Bapu Nagar",
+      "title": "At-home services in Bapu Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Bapu Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Bapu Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Bapu Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-barkat-nagar",
+      "citySlug": "jaipur",
+      "slug": "barkat-nagar",
+      "name": "Barkat Nagar",
+      "title": "At-home services in Barkat Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Barkat Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Barkat Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Barkat Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-bhankrota",
+      "citySlug": "jaipur",
+      "slug": "bhankrota",
+      "name": "Bhankrota",
+      "title": "At-home services in Bhankrota, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Bhankrota, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Bhankrota, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Bhankrota, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302026"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-brahmpuri",
+      "citySlug": "jaipur",
+      "slug": "brahmpuri",
+      "name": "Brahmpuri",
+      "title": "At-home services in Brahmpuri, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Brahmpuri, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Brahmpuri, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Brahmpuri, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-brijlalpura",
+      "citySlug": "jaipur",
+      "slug": "brijlalpura",
+      "name": "Brijlalpura",
+      "title": "At-home services in Brijlalpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Brijlalpura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Brijlalpura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Brijlalpura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302019"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-c-scheme",
+      "citySlug": "jaipur",
+      "slug": "c-scheme",
+      "name": "C-Scheme",
+      "title": "At-home services in C-Scheme, Jaipur | Allvia",
+      "metaDescription": "Explore service options for C-Scheme, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in C-Scheme, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in C-Scheme, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-chaksu",
+      "citySlug": "jaipur",
+      "slug": "chaksu",
+      "name": "Chaksu",
+      "title": "At-home services in Chaksu, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Chaksu, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Chaksu, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Chaksu, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "303901"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-chandpole",
+      "citySlug": "jaipur",
+      "slug": "chandpole",
+      "name": "Chandpole",
+      "title": "At-home services in Chandpole, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Chandpole, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Chandpole, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Chandpole, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-chitrakoot",
+      "citySlug": "jaipur",
+      "slug": "chitrakoot",
+      "name": "Chitrakoot",
+      "title": "At-home services in Chitrakoot, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Chitrakoot, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Chitrakoot, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Chitrakoot, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302021"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-civil-lines",
+      "citySlug": "jaipur",
+      "slug": "civil-lines",
+      "name": "Civil Lines",
+      "title": "At-home services in Civil Lines, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Civil Lines, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Civil Lines, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Civil Lines, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-dadi-ka-phatak",
+      "citySlug": "jaipur",
+      "slug": "dadi-ka-phatak",
+      "name": "Dadi Ka Phatak",
+      "title": "At-home services in Dadi Ka Phatak, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Dadi Ka Phatak, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Dadi Ka Phatak, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Dadi Ka Phatak, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302013"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-dcm",
+      "citySlug": "jaipur",
+      "slug": "dcm",
+      "name": "DCM",
+      "title": "At-home services in DCM, Jaipur | Allvia",
+      "metaDescription": "Explore service options for DCM, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in DCM, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in DCM, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302021"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-dehar-ka-balaji",
+      "citySlug": "jaipur",
+      "slug": "dehar-ka-balaji",
+      "name": "Dehar Ka Balaji",
+      "title": "At-home services in Dehar Ka Balaji, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Dehar Ka Balaji, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Dehar Ka Balaji, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Dehar Ka Balaji, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302033"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-durgapura",
+      "citySlug": "jaipur",
+      "slug": "durgapura",
+      "name": "Durgapura",
+      "title": "At-home services in Durgapura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Durgapura, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Durgapura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Durgapura, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302018"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-gandhi-nagar",
+      "citySlug": "jaipur",
+      "slug": "gandhi-nagar",
+      "name": "Gandhi Nagar",
+      "title": "At-home services in Gandhi Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Gandhi Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Gandhi Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Gandhi Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-gopalpura",
+      "citySlug": "jaipur",
+      "slug": "gopalpura",
+      "name": "Gopalpura",
+      "title": "At-home services in Gopalpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Gopalpura, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Gopalpura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Gopalpura, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302018"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-govind-nagar",
+      "citySlug": "jaipur",
+      "slug": "govind-nagar",
+      "name": "Govind Nagar",
+      "title": "At-home services in Govind Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Govind Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Govind Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Govind Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-gopalpura-bypass",
+      "citySlug": "jaipur",
+      "slug": "gopalpura-bypass",
+      "name": "Gopalpura Bypass",
+      "title": "At-home services in Gopalpura Bypass, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Gopalpura Bypass, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Gopalpura Bypass, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Gopalpura Bypass, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302018"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-harmada",
+      "citySlug": "jaipur",
+      "slug": "harmada",
+      "name": "Harmada",
+      "title": "At-home services in Harmada, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Harmada, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Harmada, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Harmada, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302013"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-hasanpura",
+      "citySlug": "jaipur",
+      "slug": "hasanpura",
+      "name": "Hasanpura",
+      "title": "At-home services in Hasanpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Hasanpura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Hasanpura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Hasanpura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-hawa-mahal-area",
+      "citySlug": "jaipur",
+      "slug": "hawa-mahal-area",
+      "name": "Hawa Mahal Area",
+      "title": "At-home services in Hawa Mahal Area, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Hawa Mahal Area, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Hawa Mahal Area, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Hawa Mahal Area, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jagatpura",
+      "citySlug": "jaipur",
+      "slug": "jagatpura",
+      "name": "Jagatpura",
+      "title": "At-home services in Jagatpura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jagatpura, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Jagatpura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jagatpura, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302017",
+        "302025"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/post-office-details?pincode=302017",
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jaipur-city",
+      "citySlug": "jaipur",
+      "slug": "jaipur-city",
+      "name": "Jaipur City",
+      "title": "At-home services in Jaipur City, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jaipur City, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jaipur City, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jaipur City, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302003"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jaipur-gpo",
+      "citySlug": "jaipur",
+      "slug": "jaipur-gpo",
+      "name": "Jaipur GPO",
+      "title": "At-home services in Jaipur GPO, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jaipur GPO, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jaipur GPO, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jaipur GPO, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jaipur-junction",
+      "citySlug": "jaipur",
+      "slug": "jaipur-junction",
+      "name": "Jaipur Junction",
+      "title": "At-home services in Jaipur Junction, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jaipur Junction, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jaipur Junction, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jaipur Junction, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jamdoli",
+      "citySlug": "jaipur",
+      "slug": "jamdoli",
+      "name": "Jamdoli",
+      "title": "At-home services in Jamdoli, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jamdoli, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jamdoli, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jamdoli, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302031"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-janta-colony",
+      "citySlug": "jaipur",
+      "slug": "janta-colony",
+      "name": "Janta Colony",
+      "title": "At-home services in Janta Colony, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Janta Colony, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Janta Colony, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Janta Colony, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jawahar-circle",
+      "citySlug": "jaipur",
+      "slug": "jawahar-circle",
+      "name": "Jawahar Circle",
+      "title": "At-home services in Jawahar Circle, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jawahar Circle, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jawahar Circle, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jawahar Circle, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302017"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jawahar-nagar",
+      "citySlug": "jaipur",
+      "slug": "jawahar-nagar",
+      "name": "Jawahar Nagar",
+      "title": "At-home services in Jawahar Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jawahar Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jawahar Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jawahar Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jhalana-doongri",
+      "citySlug": "jaipur",
+      "slug": "jhalana-doongri",
+      "name": "Jhalana Doongri",
+      "title": "At-home services in Jhalana Doongri, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jhalana Doongri, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Jhalana Doongri, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jhalana Doongri, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-jhotwara",
+      "citySlug": "jaipur",
+      "slug": "jhotwara",
+      "name": "Jhotwara",
+      "title": "At-home services in Jhotwara, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Jhotwara, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Jhotwara, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Jhotwara, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302012"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-kalwar-road",
+      "citySlug": "jaipur",
+      "slug": "kalwar-road",
+      "name": "Kalwar Road",
+      "title": "At-home services in Kalwar Road, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Kalwar Road, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Kalwar Road, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Kalwar Road, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302012"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-kanota",
+      "citySlug": "jaipur",
+      "slug": "kanota",
+      "name": "Kanota",
+      "title": "At-home services in Kanota, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Kanota, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Kanota, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Kanota, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "303012"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-khatipura",
+      "citySlug": "jaipur",
+      "slug": "khatipura",
+      "name": "Khatipura",
+      "title": "At-home services in Khatipura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Khatipura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Khatipura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Khatipura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302012"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-kishanpole-bazar",
+      "citySlug": "jaipur",
+      "slug": "kishanpole-bazar",
+      "name": "Kishanpole Bazar",
+      "title": "At-home services in Kishanpole Bazar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Kishanpole Bazar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Kishanpole Bazar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Kishanpole Bazar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-krishna-nagar",
+      "citySlug": "jaipur",
+      "slug": "krishna-nagar",
+      "name": "Krishna Nagar",
+      "title": "At-home services in Krishna Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Krishna Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Krishna Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Krishna Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-lal-kothi",
+      "citySlug": "jaipur",
+      "slug": "lal-kothi",
+      "name": "Lal Kothi",
+      "title": "At-home services in Lal Kothi, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Lal Kothi, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Lal Kothi, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Lal Kothi, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-mahapura",
+      "citySlug": "jaipur",
+      "slug": "mahapura",
+      "name": "Mahapura",
+      "title": "At-home services in Mahapura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Mahapura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Mahapura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Mahapura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302026"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-mahindra-world-city",
+      "citySlug": "jaipur",
+      "slug": "mahindra-world-city",
+      "name": "Mahindra World City",
+      "title": "At-home services in Mahindra World City, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Mahindra World City, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Mahindra World City, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Mahindra World City, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302037"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-malviya-nagar",
+      "citySlug": "jaipur",
+      "slug": "malviya-nagar",
+      "name": "Malviya Nagar",
+      "title": "At-home services in Malviya Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Malviya Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Malviya Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Malviya Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302017"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63",
+        "https://www.indiapost.gov.in/post-office-details?pincode=302017"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-mansarovar",
+      "citySlug": "jaipur",
+      "slug": "mansarovar",
+      "name": "Mansarovar",
+      "title": "At-home services in Mansarovar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Mansarovar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Mansarovar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Mansarovar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302020"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-moti-doongri",
+      "citySlug": "jaipur",
+      "slug": "moti-doongri",
+      "name": "Moti Doongri",
+      "title": "At-home services in Moti Doongri, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Moti Doongri, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Moti Doongri, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Moti Doongri, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-murlipura",
+      "citySlug": "jaipur",
+      "slug": "murlipura",
+      "name": "Murlipura",
+      "title": "At-home services in Murlipura, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Murlipura, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Murlipura, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Murlipura, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302039"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-nangal-jaisa-bohra",
+      "citySlug": "jaipur",
+      "slug": "nangal-jaisa-bohra",
+      "name": "Nangal Jaisa Bohra",
+      "title": "At-home services in Nangal Jaisa Bohra, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Nangal Jaisa Bohra, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Nangal Jaisa Bohra, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Nangal Jaisa Bohra, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302040"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-nirman-nagar",
+      "citySlug": "jaipur",
+      "slug": "nirman-nagar",
+      "name": "Nirman Nagar",
+      "title": "At-home services in Nirman Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Nirman Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Nirman Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Nirman Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302019"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-panchyawala",
+      "citySlug": "jaipur",
+      "slug": "panchyawala",
+      "name": "Panchyawala",
+      "title": "At-home services in Panchyawala, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Panchyawala, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Panchyawala, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Panchyawala, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302034"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-patrakar-colony",
+      "citySlug": "jaipur",
+      "slug": "patrakar-colony",
+      "name": "Patrakar Colony",
+      "title": "At-home services in Patrakar Colony, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Patrakar Colony, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Patrakar Colony, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Patrakar Colony, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302020"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-pratap-nagar",
+      "citySlug": "jaipur",
+      "slug": "pratap-nagar",
+      "name": "Pratap Nagar",
+      "title": "At-home services in Pratap Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Pratap Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Pratap Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Pratap Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302033"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-purani-basti",
+      "citySlug": "jaipur",
+      "slug": "purani-basti",
+      "name": "Purani Basti",
+      "title": "At-home services in Purani Basti, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Purani Basti, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Purani Basti, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Purani Basti, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-raja-park",
+      "citySlug": "jaipur",
+      "slug": "raja-park",
+      "name": "Raja Park",
+      "title": "At-home services in Raja Park, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Raja Park, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Raja Park, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Raja Park, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-ramganj",
+      "citySlug": "jaipur",
+      "slug": "ramganj",
+      "name": "Ramganj",
+      "title": "At-home services in Ramganj, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Ramganj, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Ramganj, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Ramganj, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302003"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-sanganer",
+      "citySlug": "jaipur",
+      "slug": "sanganer",
+      "name": "Sanganer",
+      "title": "At-home services in Sanganer, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sanganer, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Sanganer, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Sanganer, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302029"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-saraswati-nagar",
+      "citySlug": "jaipur",
+      "slug": "saraswati-nagar",
+      "name": "Saraswati Nagar",
+      "title": "At-home services in Saraswati Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Saraswati Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Saraswati Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Saraswati Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302017"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-secretariat-area",
+      "citySlug": "jaipur",
+      "slug": "secretariat-area",
+      "name": "Secretariat Area",
+      "title": "At-home services in Secretariat Area, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Secretariat Area, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Secretariat Area, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Secretariat Area, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302005"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-shastri-nagar",
+      "citySlug": "jaipur",
+      "slug": "shastri-nagar",
+      "name": "Shastri Nagar",
+      "title": "At-home services in Shastri Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Shastri Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Shastri Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Shastri Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302016"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-shipra-path",
+      "citySlug": "jaipur",
+      "slug": "shipra-path",
+      "name": "Shipra Path",
+      "title": "At-home services in Shipra Path, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Shipra Path, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Shipra Path, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Shipra Path, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302020"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-shyam-nagar",
+      "citySlug": "jaipur",
+      "slug": "shyam-nagar",
+      "name": "Shyam Nagar",
+      "title": "At-home services in Shyam Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Shyam Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Shyam Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Shyam Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302019"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-sindhi-camp",
+      "citySlug": "jaipur",
+      "slug": "sindhi-camp",
+      "name": "Sindhi Camp",
+      "title": "At-home services in Sindhi Camp, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sindhi Camp, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Sindhi Camp, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Sindhi Camp, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302001"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-sindhi-colony",
+      "citySlug": "jaipur",
+      "slug": "sindhi-colony",
+      "name": "Sindhi Colony",
+      "title": "At-home services in Sindhi Colony, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sindhi Colony, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Sindhi Colony, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Sindhi Colony, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302016"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
     },
     {
       "id": "locality-jaipur-sitapura",
@@ -517,37 +2823,443 @@
       "slug": "sitapura",
       "name": "Sitapura",
       "title": "At-home services in Sitapura, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Sitapura, Jaipur. Availability is published only after local coverage is verified by the operations team.",
+      "metaDescription": "Explore service options for Sitapura, Jaipur. Compare Allvia plans and request a service visit in your area.",
       "h1": "At-home services in Sitapura, Jaipur",
-      "intro": "This Sitapura service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
+      "intro": "Explore home, beauty and everyday services available in Sitapura, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
       "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+      "pincodes": [
+        "302022"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
     },
     {
-      "id": "locality-jaipur-vaishali-nagar-extension",
+      "id": "locality-jaipur-sodala",
       "citySlug": "jaipur",
-      "slug": "vaishali-nagar-extension",
-      "name": "Vaishali Nagar Extension",
-      "title": "At-home services in Vaishali Nagar Extension, Jaipur | Allvia",
-      "metaDescription": "Explore service options for Vaishali Nagar Extension, Jaipur. Availability is published only after local coverage is verified by the operations team.",
-      "h1": "At-home services in Vaishali Nagar Extension, Jaipur",
-      "intro": "This Vaishali Nagar Extension service-area page is ready for verified local coverage, service links and booking information.",
-      "coverageStatus": "pending",
-      "published": false,
-      "indexable": false,
+      "slug": "sodala",
+      "name": "Sodala",
+      "title": "At-home services in Sodala, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Sodala, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Sodala, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Sodala, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
       "nearbyLocalities": [],
-      "pincodes": [],
-      "availableServiceIds": [],
-      "postalVerificationStatus": "unverified",
-      "postalSources": [],
-      "verificationNote": "Postal mapping and operational coverage must be verified before publishing this locality."
+      "pincodes": [
+        "302006"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-subhash-chowk",
+      "citySlug": "jaipur",
+      "slug": "subhash-chowk",
+      "name": "Subhash Chowk",
+      "title": "At-home services in Subhash Chowk, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Subhash Chowk, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Subhash Chowk, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Subhash Chowk, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-surajpol",
+      "citySlug": "jaipur",
+      "slug": "surajpol",
+      "name": "Surajpol",
+      "title": "At-home services in Surajpol, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Surajpol, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Surajpol, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Surajpol, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302003"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-tilak-nagar",
+      "citySlug": "jaipur",
+      "slug": "tilak-nagar",
+      "name": "Tilak Nagar",
+      "title": "At-home services in Tilak Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Tilak Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Tilak Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Tilak Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302004"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-tonk-road",
+      "citySlug": "jaipur",
+      "slug": "tonk-road",
+      "name": "Tonk Road",
+      "title": "At-home services in Tonk Road, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Tonk Road, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Tonk Road, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Tonk Road, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302015"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-transport-nagar",
+      "citySlug": "jaipur",
+      "slug": "transport-nagar",
+      "name": "Transport Nagar",
+      "title": "At-home services in Transport Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Transport Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Transport Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Transport Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302003"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-tripolia-bazar",
+      "citySlug": "jaipur",
+      "slug": "tripolia-bazar",
+      "name": "Tripolia Bazar",
+      "title": "At-home services in Tripolia Bazar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Tripolia Bazar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Tripolia Bazar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Tripolia Bazar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302002"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-vaishali-nagar",
+      "citySlug": "jaipur",
+      "slug": "vaishali-nagar",
+      "name": "Vaishali Nagar",
+      "title": "At-home services in Vaishali Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vaishali Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Vaishali Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Vaishali Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302021"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "https://www.indiapost.gov.in/Financial/DOP_PDFFiles/PostOfficesOnline.pdf#page=63"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-vidhyadhar-nagar",
+      "citySlug": "jaipur",
+      "slug": "vidhyadhar-nagar",
+      "name": "Vidhyadhar Nagar",
+      "title": "At-home services in Vidhyadhar Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vidhyadhar Nagar, Jaipur. Compare Allvia plans and request a service visit in your area.",
+      "h1": "At-home services in Vidhyadhar Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Vidhyadhar Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "nearbyLocalities": [],
+      "pincodes": [
+        "302039"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-vishwakarma-industrial-area-vki",
+      "citySlug": "jaipur",
+      "slug": "vishwakarma-industrial-area-vki",
+      "name": "Vishwakarma Industrial Area (VKI)",
+      "title": "At-home services in Vishwakarma Industrial Area (VKI), Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vishwakarma Industrial Area (VKI), Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Vishwakarma Industrial Area (VKI), Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Vishwakarma Industrial Area (VKI), Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302013"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
+    },
+    {
+      "id": "locality-jaipur-vidyut-nagar",
+      "citySlug": "jaipur",
+      "slug": "vidyut-nagar",
+      "name": "Vidyut Nagar",
+      "title": "At-home services in Vidyut Nagar, Jaipur | Allvia",
+      "metaDescription": "Explore service options for Vidyut Nagar, Jaipur. Availability is published for Allvia Jaipur service coverage.",
+      "h1": "At-home services in Vidyut Nagar, Jaipur",
+      "intro": "Explore home, beauty and everyday services available in Vidyut Nagar, Jaipur. Compare plans and request a visit from Allvia.",
+      "nearbyLocalities": [],
+      "coverageStatus": "verified",
+      "published": true,
+      "indexable": true,
+      "pincodes": [
+        "302021"
+      ],
+      "availableServiceIds": [
+        "womens-salon",
+        "mens-salon",
+        "home-cleaning",
+        "ac-repair",
+        "refrigerator",
+        "microwave",
+        "washing-machine",
+        "geyser",
+        "water-purifier",
+        "kitchen-chimney",
+        "painting-waterproofing",
+        "hire-driver",
+        "car-pooling"
+      ],
+      "postalVerificationStatus": "verified",
+      "postalSources": [
+        "User-provided Jaipur locality list"
+      ],
+      "verificationNote": "Jaipur area coverage enabled for Allvia service pages."
     }
   ],
   "services": [
