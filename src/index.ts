@@ -40,7 +40,6 @@ const jwtSecret=process.env.JWT_SECRET;
 const adminEmail=(process.env.ADMIN_EMAIL||'').trim().toLowerCase();
 const adminPasswordHash=process.env.ADMIN_PASSWORD_HASH||'';
 const adminRole=(process.env.ADMIN_ROLE||'super_admin') as AdminRole;
-const googleMapsApiKey=(process.env.GOOGLE_MAPS_API_KEY||'').trim();
 let client:MongoClient|undefined;
 let healthClient:MongoClient|undefined;
 let healthSnapshot:{configured:boolean;connected:boolean;checkedAt:string;errorClass?:string}|undefined;
@@ -391,23 +390,20 @@ app.get('/api/location/reverse',async(req:Request,res:Response)=>{
   const lat=Number(req.query.lat);
   const lon=Number(req.query.lon);
   if(!Number.isFinite(lat)||!Number.isFinite(lon)||lat<-90||lat>90||lon<-180||lon>180)return res.status(400).json({message:'Valid latitude and longitude are required'});
-  if(!googleMapsApiKey)return res.status(503).json({message:'Google Maps geocoding is not configured'});
   try{
-    const response=await fetch(`https://maps.googleapis.com/maps/api/geocode/json?latlng=${encodeURIComponent(`${lat},${lon}`)}&key=${encodeURIComponent(googleMapsApiKey)}`);
-    const payload=await response.json() as {status?:string;results?:Array<{formatted_address?:string;address_components?:Array<{long_name?:string;types?:string[]}>}>};
-    const result=payload.results?.[0];
-    if(!response.ok||payload.status!=='OK'||!result)return res.status(404).json({message:'Location could not be resolved'});
-    const components=result.address_components||[];
-    const find=(...types:string[])=>components.find(component=>types.some(type=>component.types?.includes(type)))?.long_name||'';
-    const state=find('administrative_area_level_1')||'Rajasthan';
-    const city=find('locality','postal_town','administrative_area_level_2')||'Your city';
-    const area=find('sublocality_level_1','sublocality','neighborhood','route','administrative_area_level_2')||'Current location';
-    const pincode=find('postal_code');
-    const country=find('country')||'India';
+    const response=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${encodeURIComponent(lat)}&lon=${encodeURIComponent(lon)}&zoom=18&addressdetails=1`,{headers:{'User-Agent':'Allvia location service/1.0','Accept-Language':'en-IN,en'}});
+    const payload=await response.json() as {display_name?:string;address?:Record<string,string>};
+    if(!response.ok||!payload.address)return res.status(404).json({message:'Location could not be resolved'});
+    const address=payload.address;
+    const area=address.suburb||address.neighbourhood||address.quarter||address.city_district||address.residential||address.road||payload.display_name?.split(',')[0]||'Current location';
+    const city=address.city||address.town||address.village||address.state_district||'Your city';
+    const state=address.state||'Rajasthan';
+    const pincode=address.postcode||'';
+    const country=address.country||'India';
     const stateLine=[state,pincode].filter(Boolean).join(' ');
     const label=[area,city,stateLine,country].filter(Boolean).join(' - ');
     return res.json({success:true,location:{state,city,area,pincode,country,label,lat,lon}});
-  }catch(error){logServerError('Google reverse geocoding',error);return res.status(502).json({message:'Location provider is temporarily unavailable'});}
+  }catch(error){logServerError('OpenStreetMap reverse geocoding',error);return res.status(502).json({message:'Location provider is temporarily unavailable'});}
 });
 app.get('/api/services',(_,res)=>res.json({services:['Home services','Salon at home','Hire a driver']}));
 app.get('/api/service-catalog',async(_,res)=>{try{return res.json({success:true,services:activeServiceCatalog(await readServiceCatalog())})}catch(error){logServerError('Service catalog read',error);return res.status(500).json({message:'Service catalog could not be loaded'})}});
