@@ -6,7 +6,7 @@ import {logServerError} from './server-log';
 
 export type BookingStatus='Pending'|'Confirmed'|'Completed'|'Cancelled';
 export type BookingItem={serviceId:string;service:string;subService:string;childService:string;planId:string;planName:string;quantity:number;amount:number;duration?:string};
-export type BookingAddress={line1:string;area:string;city:string;pincode:string;source:'current'|'manual';latitude?:number;longitude?:number;accuracy?:number};
+export type BookingAddress={line1:string;area:string;city:string;state?:string;pincode:string;source:'current'|'manual';latitude?:number;longitude?:number;accuracy?:number};
 export type Booking={id:string;customerName:string;phone:string;service:string;area:string;city:string;serviceAddress?:BookingAddress;scheduledAt:string;scheduledDate?:string;timeSlot?:string;slotStart?:string;slotEnd?:string;amount:number;items:BookingItem[];status:BookingStatus;createdAt:string};
 
 const bookingsFile=path.resolve(process.cwd(),'data/bookings.json');

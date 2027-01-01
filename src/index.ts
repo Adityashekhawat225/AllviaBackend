@@ -27,7 +27,14 @@ const BOOKING_SLOTS=Array.from({length:14},(_,index)=>{
   return {value:`${String(start).padStart(2,'0')}:00-${String(end).padStart(2,'0')}:00`,start:`${String(start).padStart(2,'0')}:00`,end:`${String(end).padStart(2,'0')}:00`};
 });
 const BOOKING_SLOT_VALUES=new Set(BOOKING_SLOTS.map(slot=>slot.value));
-function localDateString(){const now=new Date();return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;}
+function localDateString(reference=new Date()){return `${reference.getFullYear()}-${String(reference.getMonth()+1).padStart(2,'0')}-${String(reference.getDate()).padStart(2,'0')}`;}
+function bookingSlotHasStarted(dateValue:string,slotValue:string,reference=new Date()){
+  if(dateValue!==localDateString(reference))return false;
+  const start=BOOKING_SLOTS.find(slot=>slot.value===slotValue)?.start;
+  if(!start)return false;
+  const [hours,minutes]=start.split(':').map(Number);
+  return hours*60+minutes<reference.getHours()*60+reference.getMinutes();
+}
 
 type User={_id?:ObjectId;email?:string;phone?:string;name:string;passwordHash:string;role?:string;createdAt:Date};
 type AdminSession={_id:string;email:string;role:AdminRole;createdAt:Date;expiresAt:Date;revokedAt?:Date};
@@ -179,7 +186,7 @@ function normalizeOrderItems(value:unknown):SafeOrderItem[]|null{
 function isValidServiceAddress(value:unknown):boolean{
   if(!value||typeof value!=='object')return false;
   const address=value as Record<string,unknown>;
-  return typeof address.line1==='string'&&address.line1.trim().length>=5&&typeof address.area==='string'&&address.area.trim().length>=2&&typeof address.city==='string'&&address.city.trim().length>=2&&typeof address.pincode==='string'&&/^[1-9][0-9]{5}$/.test(address.pincode.trim())&&(['current','manual'] as unknown[]).includes(address.source);
+  return typeof address.line1==='string'&&address.line1.trim().length>=1&&typeof address.area==='string'&&address.area.trim().length>=2&&typeof address.city==='string'&&address.city.trim().length>=2&&typeof address.pincode==='string'&&/^[1-9][0-9]{5}$/.test(address.pincode.trim())&&(['current','manual'] as unknown[]).includes(address.source);
 }
 
 function normalizeServiceAddress(value:unknown):BookingAddress|undefined{
@@ -190,6 +197,7 @@ function normalizeServiceAddress(value:unknown):BookingAddress|undefined{
     line1:cleanText(address.line1,240),
     area:cleanText(address.area,160),
     city:cleanText(address.city,120),
+    ...(typeof address.state==='string'&&cleanText(address.state,120)?{state:cleanText(address.state,120)}:{}),
     pincode:cleanText(address.pincode,6),
     source:address.source as 'current'|'manual',
     ...(Number.isFinite(Number(address.latitude))?{latitude:Number(address.latitude)}:{}),
@@ -213,6 +221,7 @@ app.use('/api/orders',async(req,res,next)=>{
     if(!items)return res.status(400).json({message:'Valid service plan items are required'});
     if(!/^\d{4}-\d{2}-\d{2}$/.test(scheduledDate)||scheduledDate<localDateString())return res.status(400).json({message:'Choose today or a future service date'});
     if(!BOOKING_SLOT_VALUES.has(timeSlot))return res.status(400).json({message:'Choose a valid one-hour slot between 7 AM and 9 PM'});
+    if(bookingSlotHasStarted(scheduledDate,timeSlot))return res.status(400).json({message:'That time slot has already started. Choose a later slot.'});
      const safeAddress=normalizeServiceAddress(body.serviceAddress);
      if(!safeAddress)return res.status(400).json({message:'A complete service address with a valid 6-digit pincode is required'});
     const serviceArea=await readServiceArea();
@@ -376,9 +385,9 @@ app.get('/api/location/search',async(req:Request,res:Response)=>{
     const places=results.map(item=>{
       const address=item.address||{};
       const area=address.suburb||address.neighbourhood||address.quarter||address.city_district||address.residential||address.road||item.display_name?.split(',')[0]||'Location';
-      const city=address.city||address.town||address.village||address.state_district||'India';
+      const city=address.city||address.town||address.village||address.municipality||address.county||address.state_district||'India';
       const state=address.state||'Rajasthan';
-      const pincode=address.postcode||'';
+      const pincode=address.postcode?.match(/\d{6}/)?.[0]||'';
       const country=address.country||'India';
       const label=[area,city,[state,pincode].filter(Boolean).join(' '),country].filter(Boolean).join(' - ');
       return {area,city,state,pincode,country,label,lat:Number(item.lat),lon:Number(item.lon)};
@@ -395,10 +404,10 @@ app.get('/api/location/reverse',async(req:Request,res:Response)=>{
     const payload=await response.json() as {display_name?:string;address?:Record<string,string>};
     if(!response.ok||!payload.address)return res.status(404).json({message:'Location could not be resolved'});
     const address=payload.address;
-    const area=address.suburb||address.neighbourhood||address.quarter||address.city_district||address.residential||address.road||payload.display_name?.split(',')[0]||'Current location';
-    const city=address.city||address.town||address.village||address.state_district||'Your city';
+    const area=address.suburb||address.neighbourhood||address.quarter||address.city_district||address.residential||address.hamlet||address.road||payload.display_name?.split(',')[0]||'Current location';
+    const city=address.city||address.town||address.village||address.municipality||address.county||address.state_district||'Your city';
     const state=address.state||'Rajasthan';
-    const pincode=address.postcode||'';
+    const pincode=address.postcode?.match(/\d{6}/)?.[0]||'';
     const country=address.country||'India';
     const stateLine=[state,pincode].filter(Boolean).join(' ');
     const label=[area,city,stateLine,country].filter(Boolean).join(' - ');

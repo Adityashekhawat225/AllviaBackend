@@ -5,6 +5,24 @@
     "success": true,
     "ip": "::1",
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "id": "LOGIN-1798793982565-ad3f16",
+    "createdAt": "2027-01-01T08:59:42.566Z"
+  },
+  {
+    "email": "admin@adi.com",
+    "role": "super_admin",
+    "success": true,
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "id": "LOGIN-1798792769024-2d6bb8",
+    "createdAt": "2027-01-01T08:39:29.024Z"
+  },
+  {
+    "email": "admin@adi.com",
+    "role": "super_admin",
+    "success": true,
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
     "id": "LOGIN-1798554678205-d1b922",
     "createdAt": "2026-12-29T14:31:18.205Z"
   },

@@ -248,5 +248,250 @@
     "path": "/",
     "service": "Men's salon",
     "createdAt": "2026-12-29T16:04:44.785Z"
+  },
+  {
+    "id": "EV-1798783580311-irt9bb",
+    "type": "page_view",
+    "visitorId": "1b2d5f29-4e44-43e8-8baa-40832fa5400f",
+    "path": "/",
+    "createdAt": "2027-01-01T06:06:20.311Z"
+  },
+  {
+    "id": "EV-1798783585113-14yhig",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:06:25.113Z"
+  },
+  {
+    "id": "EV-1798783586152-v2goyc",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:06:26.152Z"
+  },
+  {
+    "id": "EV-1798783672307-3buh4v",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:07:52.307Z"
+  },
+  {
+    "id": "EV-1798783782729-fk2jef",
+    "type": "page_view",
+    "visitorId": "1b2d5f29-4e44-43e8-8baa-40832fa5400f",
+    "path": "/",
+    "createdAt": "2027-01-01T06:09:42.729Z"
+  },
+  {
+    "id": "EV-1798783800032-9olvtg",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:10:00.033Z"
+  },
+  {
+    "id": "EV-1798783838926-rqk4t4",
+    "type": "page_view",
+    "visitorId": "1b2d5f29-4e44-43e8-8baa-40832fa5400f",
+    "path": "/",
+    "createdAt": "2027-01-01T06:10:38.926Z"
+  },
+  {
+    "id": "EV-1798784045718-s3qw5j",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:14:05.718Z"
+  },
+  {
+    "id": "EV-1798784073672-ui4jqd",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:14:33.672Z"
+  },
+  {
+    "id": "EV-1798784209647-mvw1uo",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:16:49.647Z"
+  },
+  {
+    "id": "EV-1798784714367-91sr9w",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:25:14.367Z"
+  },
+  {
+    "id": "EV-1798785132019-i6231o",
+    "type": "page_view",
+    "visitorId": "2e75f300-d0ad-4457-889b-22f84b8bcb53",
+    "path": "/",
+    "createdAt": "2027-01-01T06:32:12.019Z"
+  },
+  {
+    "id": "EV-1798785138103-e28tcz",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:32:18.103Z"
+  },
+  {
+    "id": "EV-1798785593659-5y12t6",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:39:53.659Z"
+  },
+  {
+    "id": "EV-1798785708145-73xp06",
+    "type": "page_view",
+    "visitorId": "1b2d5f29-4e44-43e8-8baa-40832fa5400f",
+    "path": "/",
+    "createdAt": "2027-01-01T06:41:48.145Z"
+  },
+  {
+    "id": "EV-1798785804244-dwykd2",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:43:24.244Z"
+  },
+  {
+    "id": "EV-1798786006377-9heu9l",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:46:46.377Z"
+  },
+  {
+    "id": "EV-1798786123185-sd3tcz",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T06:48:43.185Z"
+  },
+  {
+    "id": "EV-1798787330803-g0fn6q",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:08:50.803Z"
+  },
+  {
+    "id": "EV-1798787755060-0f3kez",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:15:55.060Z"
+  },
+  {
+    "id": "EV-1798787997683-a8w3s2",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:19:57.683Z"
+  },
+  {
+    "id": "EV-1798788744457-6x9orh",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:32:24.457Z"
+  },
+  {
+    "id": "EV-1798789099695-kurhzy",
+    "type": "booking_started",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Washing machine",
+    "createdAt": "2027-01-01T07:38:19.695Z"
+  },
+  {
+    "id": "EV-1798789636105-sw3sgl",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:47:16.105Z"
+  },
+  {
+    "id": "EV-1798789684039-l4nnmf",
+    "type": "service_click",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Men's salon",
+    "createdAt": "2027-01-01T07:48:04.039Z"
+  },
+  {
+    "id": "EV-1798789684044-zxknzd",
+    "type": "booking_started",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Men's salon",
+    "createdAt": "2027-01-01T07:48:04.044Z"
+  },
+  {
+    "id": "EV-1798790056835-j18sts",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T07:54:16.835Z"
+  },
+  {
+    "id": "EV-1798790063003-don2f2",
+    "type": "booking_started",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Men's salon",
+    "createdAt": "2027-01-01T07:54:23.003Z"
+  },
+  {
+    "id": "EV-1798792749660-0chrtu",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T08:39:09.660Z"
+  },
+  {
+    "id": "EV-1798792968527-pgaet3",
+    "type": "booking_started",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Microwave",
+    "createdAt": "2027-01-01T08:42:48.527Z"
+  },
+  {
+    "id": "EV-1798792968528-0wob3m",
+    "type": "service_click",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Microwave",
+    "createdAt": "2027-01-01T08:42:48.528Z"
+  },
+  {
+    "id": "EV-1798793020173-8mdce1",
+    "type": "booking_success",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "service": "Microwave",
+    "createdAt": "2027-01-01T08:43:40.173Z"
+  },
+  {
+    "id": "EV-1798795561659-418k8h",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T09:26:01.659Z"
+  },
+  {
+    "id": "EV-1798795720425-dop2yk",
+    "type": "page_view",
+    "visitorId": "34823b70-ebc0-423f-89fd-9e03fcd97822",
+    "path": "/",
+    "createdAt": "2027-01-01T09:28:40.425Z"
   }
 ]
